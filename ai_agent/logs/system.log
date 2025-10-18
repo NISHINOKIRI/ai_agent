@@ -1,0 +1,182 @@
+2025-10-18 02:14:12,691 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 02:14:12,691 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 02:14:12,692 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 02:14:12,692 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 02:14:12,692 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 02:14:12,692 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 02:14:12,692 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 02:14:12,693 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 02:14:31,573 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:14:56,326 - modules.EmbeddingCache - INFO - Сохранены эмбеддинги в кэш: 7bec5a16bc777716ce346da1feee1780 (844 чанков)
+2025-10-18 02:17:57,781 - modules.EmbeddingCache - INFO - Кэш очищен: удалено 1 файлов
+2025-10-18 02:18:38,308 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:19:39,113 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 02:19:39,113 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 02:19:39,113 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 02:19:39,113 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 02:19:39,114 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 02:19:39,114 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 02:19:39,114 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 02:19:39,114 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 02:19:57,760 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:20:21,109 - modules.EmbeddingCache - INFO - Сохранены эмбеддинги в кэш: 7bec5a16bc777716ce346da1feee1780 (844 чанков)
+2025-10-18 02:21:14,146 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:21:14,160 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 02:28:08,686 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 02:28:08,686 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 02:28:08,686 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 02:28:08,687 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 02:28:08,687 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 02:28:08,687 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 02:28:08,687 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 02:28:08,687 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 02:28:27,609 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:28:31,434 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 02:29:24,971 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:29:24,992 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 02:30:05,879 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:30:05,896 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 02:30:38,601 - modules.EmbeddingCache - INFO - Кэш очищен: удалено 1 файлов
+2025-10-18 02:31:07,685 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:31:28,425 - modules.EmbeddingCache - INFO - Сохранены эмбеддинги в кэш: 7bec5a16bc777716ce346da1feee1780 (844 чанков)
+2025-10-18 02:33:37,036 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 02:33:37,036 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 02:33:37,036 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 02:33:37,037 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 02:33:37,037 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 02:33:37,037 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 02:33:37,037 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 02:33:37,037 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 02:33:55,741 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:33:59,564 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 02:35:48,627 - modules.EmbeddingCache - INFO - Кэш очищен: удалено 1 файлов
+2025-10-18 02:39:44,084 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 02:39:44,085 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 02:39:44,085 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 02:39:44,085 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 02:39:44,085 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 02:39:44,085 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 02:39:44,086 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 02:39:44,086 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 02:40:02,831 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:40:28,140 - modules.EmbeddingCache - INFO - Сохранены эмбеддинги в кэш: 7bec5a16bc777716ce346da1feee1780 (844 чанков)
+2025-10-18 02:52:40,567 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:52:40,582 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 02:54:20,292 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 02:54:20,293 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 02:54:20,293 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 02:54:20,293 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 02:54:20,293 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 02:54:20,293 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 02:54:20,293 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 02:54:20,294 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 02:54:38,929 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 02:54:42,759 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 03:08:23,156 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 03:08:23,156 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 03:08:23,156 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 03:08:23,156 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 03:08:23,157 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 03:08:23,157 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 03:08:23,157 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 03:08:23,157 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 03:08:41,905 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 03:08:45,735 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 03:09:50,656 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 03:09:50,656 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 03:09:50,656 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 03:09:50,656 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 03:09:50,657 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 03:09:50,657 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 03:09:50,657 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 03:09:50,657 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 03:10:09,355 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 03:10:13,186 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 03:20:04,906 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 03:20:04,906 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 03:20:04,907 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 03:20:04,907 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 03:20:04,907 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 03:20:04,907 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 03:20:04,907 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 03:20:04,907 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 03:20:24,759 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 03:20:28,665 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 03:22:38,288 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 03:22:38,288 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 03:22:38,288 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 03:22:38,289 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 03:22:38,289 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 03:22:38,289 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 03:22:38,289 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 03:22:38,289 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 03:22:57,135 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 03:23:00,970 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 03:25:03,551 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 03:25:03,551 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 03:25:03,551 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 03:25:03,552 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 03:25:03,552 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 03:25:03,552 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 03:25:03,552 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 03:25:03,552 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 03:25:22,657 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 03:25:26,479 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 04:51:02,929 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 04:51:02,930 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 04:51:02,930 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 04:51:02,930 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 04:51:02,930 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 04:51:02,930 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 04:51:02,930 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 04:51:02,931 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 04:51:48,246 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 04:51:48,246 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 04:51:48,246 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 04:51:48,246 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 04:51:48,247 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 04:51:48,247 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 04:51:48,247 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 04:51:48,247 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 04:52:07,104 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 04:52:11,141 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 05:03:08,022 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 05:03:08,022 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 05:03:08,022 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 05:03:08,023 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 05:03:08,023 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 05:03:08,023 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 05:03:08,023 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 05:03:08,023 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 05:03:26,850 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 05:03:30,697 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 05:08:26,493 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 05:08:26,493 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 05:08:26,493 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 05:08:26,493 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 05:08:26,494 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 05:08:26,494 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 05:08:26,494 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 05:08:26,494 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 05:08:45,315 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 05:08:49,150 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 05:09:53,138 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 05:09:53,139 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 05:09:53,139 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 05:09:53,139 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 05:09:53,139 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 05:09:53,139 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 05:09:53,139 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 05:09:53,140 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 05:10:11,759 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 05:10:15,589 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
+2025-10-18 05:12:02,319 - core.ModuleManager - INFO - Модуль embedding_cache зарегистрирован
+2025-10-18 05:12:02,319 - core.ModuleManager - INFO - Модуль smart_chunker зарегистрирован
+2025-10-18 05:12:02,320 - core.ModuleManager - INFO - Начинаю инициализацию 2 модулей...
+2025-10-18 05:12:02,320 - modules.EmbeddingCache - INFO - Модуль кэширования эмбеддингов инициализирован
+2025-10-18 05:12:02,320 - core.ModuleManager - INFO - ✅ Модуль embedding_cache инициализирован успешно
+2025-10-18 05:12:02,320 - modules.SmartChunker - INFO - Модуль умного чанкования инициализирован с конфигом: {'chunk_size': 150, 'overlap': 30, 'min_chunk_length': 20, 'split_by_sentences': True, 'respect_paragraphs': True, 'preserve_structure': True}
+2025-10-18 05:12:02,320 - core.ModuleManager - INFO - ✅ Модуль smart_chunker инициализирован успешно
+2025-10-18 05:12:02,320 - core.ModuleManager - INFO - Инициализировано 2/2 модулей
+2025-10-18 05:12:21,187 - modules.SmartChunker - INFO - Создано 844 чанков из 18 документов
+2025-10-18 05:12:25,023 - modules.EmbeddingCache - INFO - Загружены эмбеддинги из кэша: 7bec5a16bc777716ce346da1feee1780
